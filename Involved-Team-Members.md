@@ -1,4 +1,4 @@
-Here are the members of the Telenav mapping team. There is more information on their individual profile pages.
+Here are the members of the Telenav mapping team involved in this project. There is more information on their individual profile pages.
 
 | Name        | OSM username           | 
 | ------------- |-------------| 
